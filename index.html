@@ -1,22 +1,32 @@
 <!DOCTYPE html>
 <html lang="id">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>A Letter for You</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <div class="intro" id="introText">
-      i hope you read this, even if it's too late.
-    </div>
-    <button class="btn" onclick="showLetter()">Read it</button>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>A Letter for You</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
 
-    <div class="letter" id="letterBox">
-      <p id="typedText"></p>
-      <img src="ttd.png" alt="Signature" class="signature" />
+  <!-- INTRO -->
+  <div class="intro" id="introText">
+    i hope you read this, even if it's too late.
+  </div>
+  <button class="btn" id="readBtn" onclick="showLetter()">Read it</button>
+
+  <!-- LETTER -->
+  <div class="letter" id="letterBox">
+    <p id="typedText"></p>
+
+    <!-- NAVIGATION BUTTONS (hidden sa simula) -->
+    <div id="navButtons" style="display:none; margin-top:20px; justify-content: space-between;">
+      <button class="btn" onclick="prevPageTyped()">Back</button>
+      <button class="btn" onclick="nextPageTyped()">Next</button>
     </div>
 
-    <script src="script.js"></script>
-  </body>
+    <img src="ttd.png" alt="Signature" class="signature" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
 </html>
